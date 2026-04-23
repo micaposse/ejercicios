@@ -1,12 +1,12 @@
 const pantalon = {
     modelo: "Jeans",
     talle: "40",
-    color: "azul",
+    colores: ["azul", "oxido", "negro"],
     enOferta: true
 };
 
-function mostrarDetalle({modelo,color}){
-    console.log(`Este ${modelo} viene en ${color}`)
-}
+function mostrarDetalle({modelo,colores}){
+    console.log(`Este ${modelo} viene en ${colores[1]}`)
+};
 
 mostrarDetalle(pantalon)
